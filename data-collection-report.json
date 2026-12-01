@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-01T07:13:17.861Z",
+  "curatedCount": 45,
+  "collectedCount": 120,
+  "lastRun": {
+    "candidates": 120,
+    "intraSourceDuplicates": 0,
+    "bankDuplicates": 120,
+    "added": 0
+  },
+  "sources": [
+    {
+      "name": "CoderGuide 开源面试题库",
+      "url": "https://github.com/iGaoWei/CoderGuide",
+      "status": "ok",
+      "fetched": 120
+    }
+  ]
+}

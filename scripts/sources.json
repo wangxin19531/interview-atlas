@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {
+      "id": "coder-guide",
+      "name": "CoderGuide 开源面试题库",
+      "type": "github-markdown-list",
+      "url": "https://api.github.com/repos/iGaoWei/CoderGuide/contents/README.md",
+      "pageUrl": "https://github.com/iGaoWei/CoderGuide",
+      "license": "开源项目，声明收集于网络，仅供学习交流",
+      "sectionLevels": [3, 4],
+      "enabled": true
+    }
+  ],
+  "crawl": {
+    "userAgent": "InterviewAtlasBot/1.0 (educational interview question index; contact: via GitHub repo)",
+    "delayMs": 1200,
+    "timeoutMs": 20000,
+    "maxItemsPerSource": 120,
+    "similarityThreshold": 0.82
+  }
+}
