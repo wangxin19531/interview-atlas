@@ -37,9 +37,21 @@ const filterLabels: Record<FilterKey, string> = {
   category: '分类',
 }
 
+/** 从 URL 读取初始检索条件，让 ?q= / ?category= 深链可被分享和索引 */
+function readInitialState() {
+  if (typeof window === 'undefined') return { query: '', category: ALL }
+  const params = new URLSearchParams(window.location.search)
+  const category = params.get('category') ?? ALL
+  return {
+    query: params.get('q') ?? '',
+    category: categories.includes(category) ? category : ALL,
+  }
+}
+
 export default function App() {
-  const [query, setQuery] = useState('')
-  const [filters, setFilters] = useState<Filters>(emptyFilters)
+  const initial = useMemo(readInitialState, [])
+  const [query, setQuery] = useState(initial.query)
+  const [filters, setFilters] = useState<Filters>({ ...emptyFilters, category: initial.category })
   const [sort, setSort] = useState<'heat' | 'year'>('heat')
   const [selectedId, setSelectedId] = useState<string | null>(null)
   const [filtersOpen, setFiltersOpen] = useState(false)
@@ -62,6 +74,16 @@ export default function App() {
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
   }, [selectedId])
+
+  /** 把当前筛选同步到 URL（replaceState，不污染历史），保留平台 sharecode */
+  useEffect(() => {
+    const url = new URL(window.location.href)
+    if (query.trim()) url.searchParams.set('q', query.trim())
+    else url.searchParams.delete('q')
+    if (filters.category !== ALL) url.searchParams.set('category', filters.category)
+    else url.searchParams.delete('category')
+    window.history.replaceState(null, '', url.toString())
+  }, [query, filters.category])
 
   const setFilter = (key: FilterKey, value: string) => {
     setFilters((previous) => ({ ...previous, [key]: value }))
@@ -229,17 +251,21 @@ export default function App() {
             {categories.map((category) => {
               const active = filters.category === category
               return (
-                <button
-                  type="button"
+                <a
                   key={category}
+                  href={`?category=${encodeURIComponent(category)}#results`}
                   className={`category-card${active ? ' is-active' : ''}`}
-                  onClick={() => setFilter('category', active ? ALL : category)}
-                  aria-pressed={active}
+                  onClick={(event) => {
+                    event.preventDefault()
+                    setFilter('category', active ? ALL : category)
+                    document.getElementById('results')?.scrollIntoView({ behavior: 'smooth' })
+                  }}
+                  aria-current={active ? 'true' : undefined}
                 >
                   <span className="category-name">{category}</span>
                   <span className="category-count">{categoryCounts.get(category)} 题</span>
                   <span className="category-arrow" aria-hidden="true">↗</span>
-                </button>
+                </a>
               )
             })}
           </div>

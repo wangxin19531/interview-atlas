@@ -60,6 +60,20 @@ node scripts/collect.mjs             # 执行采集并写入 src/data/bank.json
 4. 点 Deploy，得到 `*.vercel.app` 免费域名与 HTTPS。
 5. 在仓库 `Settings → Actions → General` 开启读写权限，定时任务即可自动提交题库更新；Vercel 检测到新提交会自动重新构建上线。
 
+### SEO 基础（已实现）
+
+- `index.html`：Open Graph / Twitter Card 标签、`canonical`、关键词与 `robots` 指令，以及 `WebSite + SearchAction + Dataset` 的 JSON-LD 结构化数据。
+- `public/robots.txt` 与 `public/sitemap.xml`：随构建输出到 `dist/` 根目录，供搜索引擎抓取。
+- 页面语义化：单 `h1` + 各区块 `h2` + 题目 `h3`（含 `schema.org/Question` 微数据），分类卡片为真实 `a` 内链。
+- 深链检索：`?q=关键词` 与 `?category=分类名` 可直接打开筛选结果，筛选变更会同步到 URL（保留平台 `sharecode`）。
+
+**⚠️ 换独立域名时必须同步更新以下 4 处域名**（当前写死为 WorkBuddy 分享域名）：
+1. `index.html` 中 `og:url`、`link[rel=canonical]` 及 JSON-LD 的 `@id` / `url` / `urlTemplate`（共约 6 处）
+2. `public/robots.txt` 中的 `Sitemap:` 地址
+3. `public/sitemap.xml` 中的 `<loc>`
+
+> 说明：搜索引擎不会收录带 `sharecode` 的临时分享链接。只有部署到独立域名（如 `*.vercel.app`）并更新上述地址后，SEO 才会真正生效。当前改动是把"可被正确抓取"的基础打好，不改动现有功能。
+
 ## 五、数据合规说明
 
 - 仅采集明确声明开源/公开、允许学习交流的题库内容。
@@ -83,7 +97,7 @@ node scripts/collect.mjs             # 执行采集并写入 src/data/bank.json
 **P3 · 社区与增长（1-2 月）**
 - 投稿入口：用户提交题目经审核入库，来源记为 `community`
 - 按公司/年份的面经合集页，支持时间线浏览
-- SEO 静态化：分类页生成静态 HTML，提升搜索引擎收录
+- SEO 静态化（P0 基础已完成）：分类页与题目详情页生成静态 HTML，让 1388 道题可被逐页收录
 
 **P4 · 可选升级（按需）**
 - 流量增长后迁移至 Cloudflare Pages（同样免费）或接入对象存储

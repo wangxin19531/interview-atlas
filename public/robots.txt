@@ -1,0 +1,5 @@
+# 面典 · 开发岗位面试题检索库
+User-agent: *
+Allow: /
+
+Sitemap: https://interview-atlas.app.workbuddy.host/sitemap.xml

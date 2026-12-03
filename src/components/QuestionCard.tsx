@@ -10,12 +10,20 @@ interface QuestionCardProps {
 
 export default function QuestionCard({ question, index, onOpen }: QuestionCardProps) {
   return (
-    <li className="question-item">
-      <button type="button" className="question-card" onClick={onOpen} aria-haspopup="dialog">
+    <li className="question-item" itemScope itemType="https://schema.org/Question">
+      <article className="question-card">
+        <button
+          type="button"
+          className="q-overlay"
+          onClick={onOpen}
+          aria-haspopup="dialog"
+          aria-label={`查看题目：${question.title}`}
+        />
+
         <span className="q-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
 
-        <span className="q-main">
-          <span className="q-topline">
+        <div className="q-main">
+          <div className="q-topline">
             <span className="q-company">
               <span className="company-dot" aria-hidden="true" />
               {question.company}
@@ -25,16 +33,16 @@ export default function QuestionCard({ question, index, onOpen }: QuestionCardPr
             <span className={`q-origin origin-${question.origin}`}>
               {question.origin === 'collected' ? '公开采集' : '精选'}
             </span>
-          </span>
-          <span className="q-title">{question.title}</span>
-          <span className="q-tags">
+          </div>
+          <h3 className="q-title" itemProp="name">{question.title}</h3>
+          <div className="q-tags">
             {question.tags.slice(0, 4).map((tag) => (
               <span className="q-tag" key={tag}>{tag}</span>
             ))}
-          </span>
-        </span>
+          </div>
+        </div>
 
-        <span className="q-side">
+        <div className="q-side">
           <span className="q-direction">{question.direction}</span>
           <span className="q-type">{question.type}</span>
           <span className="q-year">{question.year} · {question.season}</span>
@@ -48,14 +56,14 @@ export default function QuestionCard({ question, index, onOpen }: QuestionCardPr
               {question.heat}
             </span>
           </span>
-        </span>
+        </div>
 
         <span className="q-arrow" aria-hidden="true">
           <svg viewBox="0 0 20 20" focusable="false">
             <path d="M4 10h11M11 6l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </span>
-      </button>
+      </article>
     </li>
   )
 }
