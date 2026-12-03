@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T07:13:17.861Z",
+  "generatedAt": "2026-12-03T07:19:11.342Z",
   "curatedCount": 45,
-  "collectedCount": 120,
+  "collectedCount": 590,
   "lastRun": {
-    "candidates": 120,
-    "intraSourceDuplicates": 0,
-    "bankDuplicates": 120,
+    "candidates": 596,
+    "intraSourceDuplicates": 6,
+    "bankDuplicates": 590,
     "added": 0
   },
   "sources": [
@@ -14,6 +14,12 @@
       "url": "https://github.com/iGaoWei/CoderGuide",
       "status": "ok",
       "fetched": 120
+    },
+    {
+      "name": "JavaGuide 开源面试题库",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "status": "ok",
+      "fetched": 476
     }
   ]
 }

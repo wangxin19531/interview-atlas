@@ -9,6 +9,20 @@
       "license": "开源项目，声明收集于网络，仅供学习交流",
       "sectionLevels": [3, 4],
       "enabled": true
+    },
+    {
+      "id": "java-guide",
+      "name": "JavaGuide 开源面试题库",
+      "type": "github-question-docs",
+      "url": "https://api.github.com/repos/Snailclimb/JavaGuide/contents/README.md",
+      "pageUrl": "https://github.com/Snailclimb/JavaGuide",
+      "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+      "repo": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "docPattern": "(^|/)[^/]*questions[^/]*\\.md$",
+      "maxDocs": 25,
+      "maxItems": 800,
+      "enabled": true
     }
   ],
   "crawl": {

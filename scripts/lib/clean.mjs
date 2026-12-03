@@ -34,7 +34,7 @@ export function cleanTitle(rawTitle) {
   title = title.replace(/^\s*[-*+]\s+/, '')
   title = title.replace(/^\s*\d+[.、)]\s*/, '')
   title = title.replace(/^面试官[:：]\s*/, '')
-  title = title.replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, '')
+  title = title.replace(/[\p{Extended_Pictographic}\uFE0F\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, '')
   title = title.replace(/[【\[]高频[】\]]/g, '')
   return normalizeWhitespace(title)
 }

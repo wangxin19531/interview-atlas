@@ -8,3 +8,4 @@ dist
 !.env.example
 .workbuddy
 .wbapp_*.genie
+scripts/.cache/
