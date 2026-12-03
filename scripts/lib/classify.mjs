@@ -7,8 +7,8 @@ const RULES = [
   { direction: 'React', category: '前端开发', keywords: ['react', 'hooks', 'useeffect', 'usestate', 'redux', '虚拟dom'] },
   { direction: 'Vue', category: '前端开发', keywords: ['vue', 'nexttick', 'vuex', '组建', '双向绑定', '响应式'] },
   { direction: 'TypeScript', category: '前端开发', keywords: ['typescript', '泛型', '类型体操', 'interface'] },
-  { direction: 'JavaScript', category: '前端开发', keywords: ['javascript', '原型', '闭包', 'promise', 'async', 'await', '词法作用域', '变量作用域', '事件循环', '防抖函数', '节流函数', '垃圾回收', 'es6'] },
-  { direction: 'CSS/HTML', category: '前端开发', keywords: ['css', 'html', '浮动', '选择器', 'flex', 'grid', '盒模型', '语义化', '重绘', '回流'] },
+  { direction: 'JavaScript', category: '前端开发', keywords: ['javascript', 'ecmascript', 'jquery', '原型', '闭包', 'promise', 'async', 'await', '词法作用域', '变量作用域', '事件循环', '防抖函数', '节流函数', '垃圾回收', 'es6'] },
+  { direction: 'CSS/HTML', category: '前端开发', keywords: ['css', 'html', 'h5', '小程序', '浮动', '选择器', 'flex', 'grid', '盒模型', '语义化', '重绘', '回流'] },
   { direction: 'Node.js', category: '前端开发', keywords: ['node', 'express', 'koa', 'npm'] },
   { direction: 'Java', category: '后端开发', keywords: ['java', 'jvm', 'spring', 'bean', 'ioc', 'aop', '多线程', '并发', '反射', '垃圾回收机制'] },
   { direction: 'Go', category: '后端开发', keywords: ['golang', 'go语言', 'goroutine', 'channel'] },
@@ -19,7 +19,7 @@ const RULES = [
   { direction: '操作系统', category: '计算机基础', keywords: ['操作系统', '进程', '线程', '内存', '虚拟内存', '死锁'] },
   { direction: '算法与数据结构', category: '算法与数据结构', keywords: ['算法', '链表', '二叉树', '排序', '动态规划', '双指针', '栈', '队列', '哈希表', '复杂度'] },
   { direction: '系统设计', category: '系统设计', keywords: ['系统设计', '高并发', '分布式', '秒杀', '限流', '负载均衡', '微服务'] },
-  { direction: '通用能力', category: '通用能力', keywords: ['项目', '行为', '职业规划', '离职', '优缺点', 'star'] },
+  { direction: '通用能力', category: '通用能力', keywords: ['项目', '行为', '职业规划', '离职', '优缺点', 'star', '软技能'] },
 ]
 
 const TYPE_RULES = [

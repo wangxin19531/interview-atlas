@@ -68,10 +68,10 @@ async function fetchContent(url, config) {
  * 解析「分类标题 + 题目链接列表」结构的 Markdown。
  * 例：#### Vue面试题  →  - [面试官：xxx？](https://...)
  */
-export function parseMarkdownList(text, source, config) {
+export function parseMarkdownList(text, source, config, maxItems = config.maxItemsPerSource, defaultContext = '') {
   const lines = text.split('\n')
   const items = []
-  let context = ''
+  let context = defaultContext
 
   for (const line of lines) {
     const heading = line.match(/^(#{3,6})\s+(.+)$/)
@@ -81,7 +81,7 @@ export function parseMarkdownList(text, source, config) {
     }
 
     const linkMatch = line.match(/^\s*[-*+]\s+\[([^\]]+)\]\(([^)]+)\)/)
-    if (linkMatch && items.length < config.maxItemsPerSource) {
+    if (linkMatch && items.length < maxItems) {
       const title = cleanTitle(linkMatch[1])
       const link = linkMatch[2]
       if (title.length < 6 || title.length > 120) continue
@@ -91,7 +91,7 @@ export function parseMarkdownList(text, source, config) {
     }
 
     const plainMatch = line.match(/^\s*面试官[:：]\s*(.+?)[？?]?\s*$/)
-    if (plainMatch && items.length < config.maxItemsPerSource) {
+    if (plainMatch && items.length < maxItems) {
       const title = cleanTitle(plainMatch[1])
       if (title.length >= 6 && title.length <= 120) {
         items.push({ title, link: source.pageUrl, context })
@@ -112,13 +112,17 @@ function isQuestionTitle(title) {
     || /(表中检索|检索所有|返回所有|查询所有)/.test(title)
 }
 
-/** 从 README 中发现题库文档（按文件名正则筛选，避免采集到面试经验/简历类文章） */
+/** 从 README 中发现题库文档（列表或表格链接均可，按文件名正则筛选） */
 export function discoverDocs(text, source) {
   const pattern = new RegExp(source.docPattern, 'i')
   const docs = []
-  const linkPattern = /^\s*[-*+]\s+\[([^\]]+)\]\((\.\/docs\/[^)]+\.md)\)/gm
+  const linkPattern = /\[([^\]]+)\]\(([^)]+\.md)(?:\s+"[^"]*")?\)/g
+  const seen = new Set()
   for (const match of text.matchAll(linkPattern)) {
     const docPath = match[2].replace(/^\.\//, '')
+    if (seen.has(docPath)) continue
+    seen.add(docPath)
+    if (source.excludeTitle && new RegExp(source.excludeTitle).test(cleanTitle(match[1]))) continue
     if (!pattern.test(docPath)) continue
     docs.push({
       path: docPath,
@@ -212,7 +216,9 @@ async function main() {
         for (const doc of docs) {
           try {
             const docResult = await fetchContent(doc.url, config.crawl)
-            const docItems = parseQuestionDoc(docResult.text, doc, source.maxItems)
+            const docItems = source.parseMode === 'list'
+              ? parseMarkdownList(docResult.text, source, config.crawl, source.maxItems, doc.title)
+              : parseQuestionDoc(docResult.text, doc, source.maxItems)
             items.push(...docItems)
             console.log(`  · ${doc.title}: ${docItems.length} 道`)
           } catch (error) {

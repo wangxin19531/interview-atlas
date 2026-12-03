@@ -17,7 +17,15 @@
 | 定时更新 | GitHub Actions 每日采集，有变更自动提交 | ✅ |
 | 免费上线 | Vercel Hobby + 公共 Git 仓库 | ✅ |
 
-当前题库：45 道人工精选题 + 120 道自动采集题（来自 CoderGuide 开源题库）。
+当前题库：45 道人工精选题 + 1297 道自动采集题，来自 3 个公开源：
+
+| 数据源 | 许可 | 采集方式 | 题数 |
+|--------|------|----------|------|
+| CoderGuide | 开源声明、仅供学习交流 | README 题目链接列表 | 120 |
+| JavaGuide | Apache-2.0 | README 自动发现 25 篇题库文档，提取问句/命令式标题 | 470 |
+| fe-interview | MIT | README 表格发现 11 篇分类题库，提取题目链接列表 | 723 |
+
+采集器只保存题目、分类标签与来源链接，不转载、不编造答案；每篇文档单独记录来源与许可。
 
 ## 二、免费成本路径
 
@@ -91,8 +99,9 @@ src/
     types.ts           # 数据模型（含来源记录）
   components/          # UI 组件
 scripts/
-  collect.mjs          # 采集主流程
-  sources.json         # 数据源配置
+  collect.mjs          # 采集主流程（--dry-run 演练，--refresh 强制刷新缓存）
+  sources.json         # 数据源配置（新增源只需在此追加一条）
+  .cache/              # 文档内容本地缓存（6 天有效，规避 GitHub API 限速，不入库）
   lib/                 # 清洗/去重/分类工具
   migrate-curated.mjs  # 种子题库迁移工具
 .github/workflows/

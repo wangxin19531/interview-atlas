@@ -20,8 +20,24 @@
       "repo": "Snailclimb/JavaGuide",
       "branch": "main",
       "docPattern": "(^|/)[^/]*questions[^/]*\\.md$",
+      "excludeTitle": "付费",
       "maxDocs": 25,
       "maxItems": 800,
+      "enabled": true
+    },
+    {
+      "id": "fe-interview",
+      "name": "fe-interview 前端面试题库",
+      "type": "github-question-docs",
+      "parseMode": "list",
+      "url": "https://api.github.com/repos/haizlin/fe-interview/contents/README.md",
+      "pageUrl": "https://github.com/haizlin/fe-interview",
+      "license": "MIT（开源项目，题目版权归原作者所有）",
+      "repo": "haizlin/fe-interview",
+      "branch": "master",
+      "docPattern": "^(category|lib|tools)/(html|css|js|skill|ECMAScript|nodejs|Vue|React|jQuery|wxapp|webpack)\\.md$",
+      "maxDocs": 11,
+      "maxItems": 100,
       "enabled": true
     }
   ],
