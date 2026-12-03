@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T07:36:45.888Z",
+  "generatedAt": "2026-12-03T08:13:55.680Z",
   "questions": [
     {
       "id": "Q-001",
@@ -42193,17 +42193,1445 @@
         "crawledAt": "2026-12-03T07:35:37.445Z"
       },
       "updatedAt": "2026-12-03T07:35:37.445Z"
+    },
+    {
+      "id": "COL-MX7A3W5T-419",
+      "title": "什么是关系型数据库？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 基础。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-420",
+      "title": "什么是 SQL？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 基础。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-421",
+      "title": "什么是 MySQL？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 基础。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-422",
+      "title": "MySQL 有什么优点？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 基础。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-423",
+      "title": "整数类型的 UNSIGNED 属性有什么用？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-424",
+      "title": "CHAR 和 VARCHAR 的区别是什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-425",
+      "title": "VARCHAR(100)和 VARCHAR(10)的区别是什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-426",
+      "title": "DECIMAL 和 FLOAT/DOUBLE 的区别是什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-427",
+      "title": "为什么不推荐使用 TEXT 和 BLOB？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-428",
+      "title": "DATETIME 和 TIMESTAMP 的区别是什么？如何选择？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5U-429",
+      "title": "NULL 和 '' 的区别是什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-430",
+      "title": "Boolean 类型如何表示？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-431",
+      "title": "手机号存储用 INT 还是 VARCHAR？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 字段类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-432",
+      "title": "MySQL 支持哪些存储引擎？默认使用哪个？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 存储引擎。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-433",
+      "title": "MySQL 存储引擎架构了解吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "系统设计",
+      "difficulty": "困难",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 存储引擎。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-434",
+      "title": "MyISAM 和 InnoDB 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 存储引擎。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-435",
+      "title": "MyISAM 和 InnoDB 如何选择？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 存储引擎。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-436",
+      "title": "MySQL 索引底层数据结构是什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-437",
+      "title": "为什么 InnoDB 没有使用哈希作为索引的数据结构？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-438",
+      "title": "为什么 InnoDB 没有使用 B 树作为索引的数据结构？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-439",
+      "title": "什么是覆盖索引？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-440",
+      "title": "SELECT \\* 会导致索引失效吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5V-441",
+      "title": "哪些字段适合创建索引？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-442",
+      "title": "索引失效的原因有哪些？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 索引。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-443",
+      "title": "什么是数据库事务？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-444",
+      "title": "并发事务带来了哪些问题?",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · 提交事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-445",
+      "title": "不可重复读和幻读有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · 提交事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-446",
+      "title": "并发事务的控制方式有哪些？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · 提交事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-447",
+      "title": "SQL 标准定义了哪些事务隔离级别?",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · 提交事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-448",
+      "title": "MySQL 的默认隔离级别是什么?",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · 提交事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-449",
+      "title": "MySQL 的隔离级别是基于锁实现的吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · 提交事务。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-450",
+      "title": "表级锁和行级锁了解吗？有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-451",
+      "title": "行级锁的使用有什么注意事项？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5W-452",
+      "title": "InnoDB 有哪几类行锁？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-453",
+      "title": "共享锁和排他锁呢？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-454",
+      "title": "意向锁有什么作用？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-455",
+      "title": "当前读和快照读有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-456",
+      "title": "自增锁有了解吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 锁。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-457",
+      "title": "能用 MySQL 直接存储文件（比如图片）吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-458",
+      "title": "MySQL 如何存储 IP 地址？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-459",
+      "title": "有哪些常见的 SQL 优化手段？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-460",
+      "title": "如何分析 SQL 的性能？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-461",
+      "title": "读写分离和分库分表了解吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-462",
+      "title": "深度分页如何优化？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-463",
+      "title": "数据冷热分离如何做？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MX7A3W5X-464",
+      "title": "MySQL 性能怎么优化？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · MySQL 常见知识点&面试题总结 · MySQL 性能优化。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/mysql/mysql-questions-01.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-03T08:13:55.680Z"
+      },
+      "updatedAt": "2026-12-03T08:13:55.680Z"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-03T07:36:45.888Z",
+    "generatedAt": "2026-12-03T08:13:55.680Z",
     "curatedCount": 45,
-    "collectedCount": 1297,
+    "collectedCount": 1343,
     "lastRun": {
-      "candidates": 1305,
+      "candidates": 1351,
       "intraSourceDuplicates": 8,
       "bankDuplicates": 1297,
-      "added": 0
+      "added": 46
     },
     "sources": [
       {
@@ -42216,7 +43644,7 @@
         "name": "JavaGuide 开源面试题库",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "status": "ok",
-        "fetched": 460
+        "fetched": 506
       },
       {
         "name": "fe-interview 前端面试题库",

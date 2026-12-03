@@ -28,6 +28,9 @@ const dryRun = process.argv.includes('--dry-run')
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
+// CI 中由工作流注入内置 GITHUB_TOKEN：认证后限额 5000 次/小时，避免多源采集撞 60 次/小时的未认证上限
+const githubToken = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
+
 // 本地缓存：避免 GitHub API 未认证限速（60 次/小时）中断采集；6 天后自动失效
 const cacheDir = path.join(root, 'scripts', '.cache')
 const CACHE_TTL_MS = 6 * 24 * 60 * 60 * 1000
@@ -49,6 +52,7 @@ async function fetchContent(url, config) {
         'User-Agent': config.userAgent,
         Accept: 'application/vnd.github+json',
         'X-GitHub-Api-Version': '2022-11-28',
+        ...(githubToken ? { Authorization: `Bearer ${githubToken}` } : {}),
       },
       signal: controller.signal,
     })

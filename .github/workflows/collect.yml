@@ -6,6 +6,8 @@ on:
     - cron: '0 2 * * *'
   workflow_dispatch:
 
+# 工作流内显式声明写权限即可覆盖仓库默认的只读设置（GitHub 官方文档），
+# 保证下面的 git push 能把采集到的新题提交回仓库。
 permissions:
   contents: write
 
@@ -28,6 +30,9 @@ jobs:
 
       - name: 运行采集脚本
         id: collect
+        env:
+          # 内置令牌用于 GitHub API 认证，避免多源采集触发未认证的 60 次/小时限额
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/collect.mjs
 
       - name: 检测题库变更
