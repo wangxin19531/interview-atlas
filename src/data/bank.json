@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T13:09:23.372Z",
+  "generatedAt": "2026-12-17T08:00:32.407Z",
   "questions": [
     {
       "id": "Q-001",
@@ -43621,17 +43621,3344 @@
         "crawledAt": "2026-12-03T08:13:55.680Z"
       },
       "updatedAt": "2026-12-03T08:13:55.680Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-287",
+      "title": "数组和切片有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-288",
+      "title": "切片的底层结构是怎样的？len 和 cap 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-289",
+      "title": "Go 是值传递还是引用传递？为什么函数里能修改切片？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-290",
+      "title": "append 一定会修改原来的底层数组吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-291",
+      "title": "切片是如何扩容的？每次都扩容两倍吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-292",
+      "title": "切片赋值、copy 和 slices.Clone 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-293",
+      "title": "为什么只保留几十个字节，却可能占用几 MB 的内存？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBN-294",
+      "title": "nil 切片和空切片有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数组与切片。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-295",
+      "title": "new 和 make 有什么区别？用 new 创建的 map 能直接写入吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-296",
+      "title": "如何判断 map 中是否存在某个 key？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-297",
+      "title": "哪些类型可以作为 map 的 key？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-298",
+      "title": "为什么不能直接修改 map 中结构体的字段？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-299",
+      "title": "map 的遍历顺序是固定的吗？遍历时能删除元素吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-300",
+      "title": "Go 的 map 底层是怎么实现的？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-301",
+      "title": "map 是怎么扩容的？删除元素后会自动缩容吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-302",
+      "title": "两个 goroutine 写同一个 map 的不同 key，安全吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-303",
+      "title": "map 作为函数参数传递，需要传指针吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · map。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-304",
+      "title": "Go 有哪些常用的数据类型？它们的零值是什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数据类型与函数。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-305",
+      "title": "string、byte 和 rune 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数据类型与函数。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-306",
+      "title": "如何截取包含中文的字符串？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数据类型与函数。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBO-307",
+      "title": "拼接字符串用 + 就行了，什么时候需要 strings.Builder？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数据类型与函数。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-308",
+      "title": "for range 里的变量是原来的元素吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数据类型与函数。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-309",
+      "title": "匿名函数和闭包有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "JavaScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 数据类型与函数。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-310",
+      "title": "Go 如何实现封装、继承和多态？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "困难",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-311",
+      "title": "值接收者和指针接收者有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-312",
+      "title": "结构体字段上的 tag 有什么用？反射能修改哪些字段？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-313",
+      "title": "空接口和空结构体有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-314",
+      "title": "接口值里存了什么？两个接口值能直接用 == 比较吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-315",
+      "title": "类型断言失败会发生什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-316",
+      "title": "有了 any，为什么还需要泛型？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "TypeScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "TypeScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 结构体与接口。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "TypeScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-317",
+      "title": "error 和 panic 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-318",
+      "title": "返回了一个 nil 指针，为什么 err != nil？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-319",
+      "title": "错误被包装后，怎么判断它是哪一种错误？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-320",
+      "title": "defer 什么时候执行？多个 defer 的执行顺序是怎样的？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBP-321",
+      "title": "defer 能修改函数的返回值吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-322",
+      "title": "循环里用 defer 关闭文件有什么问题？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-323",
+      "title": "recover 能捕获其他 goroutine 的 panic 吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 基础常见面试题总结 · 错误处理与 defer。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-324",
+      "title": "goroutine 和操作系统线程有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java",
+        "Go",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · goroutine 与 WaitGroup。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-325",
+      "title": "main 函数返回时，会等其他 goroutine 执行完吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · goroutine 与 WaitGroup。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-326",
+      "title": "为什么通常要在启动 goroutine 之前调用 Add？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · goroutine 与 WaitGroup。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-327",
+      "title": "用 WaitGroup 等所有任务完成，并发 append 就安全了吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · goroutine 与 WaitGroup。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-328",
+      "title": "有缓冲和无缓冲的 channel 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-329",
+      "title": "channel 底层是怎么实现的？每次发送都要先写入缓冲区吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-330",
+      "title": "向 nil channel 和已关闭的 channel 发送、接收数据会怎样？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-331",
+      "title": "channel 一定要关闭吗？多个发送方由谁来关闭？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-332",
+      "title": "用 channel 传递切片，接收方拿到的是一份独立的数据吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-333",
+      "title": "select 有多个 case 同时就绪，先执行哪一个？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · select 与多个 channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-334",
+      "title": "select 同时等多个 channel，会一直轮询吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · select 与多个 channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-335",
+      "title": "select 走了 default，为什么还会调用发送语句里的函数？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · select 与多个 channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-336",
+      "title": "为什么 channel 关闭后，for select 循环的 CPU 占用反而高了？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · select 与多个 channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBQ-337",
+      "title": "如何让两个 goroutine 交替打印 1 到 6？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · select 与多个 channel。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-338",
+      "title": "Context 有什么用？调用 cancel 就能停止 goroutine 吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · Context 与 goroutine 泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-339",
+      "title": "取消一个子 Context，会影响父 Context 和其他子 Context 吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · Context 与 goroutine 泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-340",
+      "title": "Context 可以传递哪些值？多个 goroutine 能共用吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · Context 与 goroutine 泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-341",
+      "title": "什么是 goroutine 泄漏？只取第一个查询结果，另一个 goroutine 怎么办？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · Context 与 goroutine 泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-342",
+      "title": "怎么写测试，才能发现上面这个 goroutine 泄漏？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · Context 与 goroutine 泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-343",
+      "title": "Mutex 和 RWMutex 有什么区别？读多写少就一定用读写锁吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 锁与并发安全。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-344",
+      "title": "Mutex 解锁后，等得最久的 goroutine 一定先拿到锁吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 锁与并发安全。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-345",
+      "title": "count++ 为什么不是原子操作？用 atomic 就能解决吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 锁与并发安全。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-346",
+      "title": "sync.Map 和普通 map 加锁怎么选？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 锁与并发安全。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-347",
+      "title": "sync.Once 初始化失败后，下次调用会重试吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 锁与并发安全。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-348",
+      "title": "如何排查数据竞争？go test -race 通过了就一定安全吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 锁与并发安全。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-349",
+      "title": "如何用 channel 限制并发数？和协程池有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 并发控制与任务协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-350",
+      "title": "多个任务并发执行，一个失败了，如何让其他任务也停下来？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 并发编程常见面试题总结 · 并发控制与任务协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-351",
+      "title": "G、M、P 分别是什么？为什么要有 P？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · GMP 调度模型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBR-352",
+      "title": "GOMAXPROCS 设为 1，多个 goroutine 还能并发执行吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · GMP 调度模型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-353",
+      "title": "容器里 GOMAXPROCS 默认等于 CPU 核数吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · GMP 调度模型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-354",
+      "title": "新建的 goroutine 会按创建顺序执行吗？什么是工作窃取？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · GMP 调度模型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-355",
+      "title": "goroutine 阻塞在网络 I/O 上，线程也会跟着阻塞吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go",
+        "计算机网络",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · goroutine 的阻塞与抢占。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-356",
+      "title": "如果阻塞的是系统调用，G、M、P 会怎么样？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · goroutine 的阻塞与抢占。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-357",
+      "title": "只有一个 P，一个 goroutine 一直做计算，其他 goroutine 还有机会运行吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · goroutine 的阻塞与抢占。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-358",
+      "title": "goroutine 很轻量，启动 1 万个要占多少内存？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go",
+        "操作系统",
+        "算法与数据结构"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 栈与内存分配。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-359",
+      "title": "每个 goroutine 的栈都是 2 KiB 吗？栈不够了怎么办？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go",
+        "操作系统",
+        "算法与数据结构"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 栈与内存分配。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-360",
+      "title": "g0 是什么？goroutine 的栈都快用完了，在哪里执行扩栈操作？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Go",
+        "操作系统",
+        "算法与数据结构"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 栈与内存分配。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-361",
+      "title": "什么是逃逸分析？返回局部变量的地址一定会分配堆内存吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统",
+        "算法与数据结构"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 栈与内存分配。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-362",
+      "title": "Go 是怎么分配堆内存的？每次分配都要加锁吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库",
+        "操作系统",
+        "算法与数据结构"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 栈与内存分配。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-363",
+      "title": "Go 怎么判断一个对象能不能回收？什么是三色标记？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-364",
+      "title": "并发标记时，业务代码还在修改指针，怎么避免漏标？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-365",
+      "title": "Go 的 GC 会暂停整个程序吗？为什么停顿很短，接口也可能变慢？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-366",
+      "title": "Go 1.26 默认启用的 Green Tea GC 有什么变化？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBS-367",
+      "title": "切片长度已经是 0，为什么执行了 GC 还占着几十 MiB 内存？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 内存占用与 GC 调优。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-368",
+      "title": "怎么看 Go 的 GC 日志？一次 GC 期间，业务停了多久？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 内存占用与 GC 调优。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-369",
+      "title": "GOGC 设为 100，堆内存翻倍时才开始 GC 吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 内存占用与 GC 调优。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-370",
+      "title": "设置了 GOMEMLIMIT，为什么容器还可能 OOM？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 运行时常见面试题总结 · 内存占用与 GC 调优。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-371",
+      "title": "Gin 中间件里已经 return 了，为什么还会执行后面的处理函数？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Gin 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-372",
+      "title": "c.Next() 有什么用？多个中间件按什么顺序执行？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Gin 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-373",
+      "title": "Gin 的路由是怎么匹配的？和 net/http 有什么关系？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Gin 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-374",
+      "title": "BindJSON 和 ShouldBindJSON 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Gin 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-375",
+      "title": "能把 gin.Context 直接传给 goroutine 吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Gin 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-376",
+      "title": "http.Client.Do 返回的 err 为 nil，说明请求成功了吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · net/http。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-377",
+      "title": "为什么要复用 http.Client？关掉响应体就一定能复用连接吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · net/http。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-378",
+      "title": "http.Client 的 Timeout 包含读取响应体的时间吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · net/http。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-379",
+      "title": "接口只允许耗时 800 ms，调用三个下游，超时时间怎么设置？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · net/http。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-380",
+      "title": "服务端配置了 WriteTimeout，执行时间过长的处理函数会停下来吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · net/http。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-381",
+      "title": "sql.Open 会立即建立数据库连接吗？每次请求都要调用一次吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 数据库操作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-382",
+      "title": "导入数据库驱动为什么要写下划线？init 函数什么时候执行？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 数据库操作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBT-383",
+      "title": "SQL 只执行了 5 ms，为什么 Go 里查一次数据库要 500 ms？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 数据库操作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-384",
+      "title": "QueryRowContext 和 QueryContext 有什么区别？为什么要检查 rows.Err()？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 数据库操作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-385",
+      "title": "Go 里怎么使用事务？事务里混着用 db 和 tx 有什么问题？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 数据库操作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-386",
+      "title": "GORM 更新成功了，为什么数据库里的 true 没改成 false？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 数据库操作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-387",
+      "title": "go.mod 和 go.sum 有什么区别？同一个依赖有多个版本怎么办？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Go Modules 和测试。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-388",
+      "title": "怎么用 httptest 测试 HTTP 接口？什么时候需要启动一个服务？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · Go Modules 和测试。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-389",
+      "title": "Go 服务 CPU 使用率过高，怎么用 pprof 排查？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 性能排查与服务发布。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-390",
+      "title": "Go 服务内存一直涨，怎么看是分配太多还是对象没释放？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 性能排查与服务发布。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-391",
+      "title": "goroutine 数量一直涨，怎么判断有没有泄漏？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Go",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Go"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 性能排查与服务发布。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Go 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXR9SOBU-392",
+      "title": "Go 服务如何实现优雅停机？调用 Shutdown 后能马上退出吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "困难",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Go 后端开发常见面试题总结 · 性能排查与服务发布。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/go/go-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-17T08:00:32.407Z"
+      },
+      "updatedAt": "2026-12-17T08:00:32.407Z"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-16T13:09:23.372Z",
+    "generatedAt": "2026-12-17T08:00:32.407Z",
     "curatedCount": 45,
-    "collectedCount": 1343,
+    "collectedCount": 1449,
     "lastRun": {
-      "candidates": 1351,
+      "candidates": 1415,
       "intraSourceDuplicates": 8,
-      "bankDuplicates": 1343,
-      "added": 0
+      "bankDuplicates": 1301,
+      "added": 106
     },
     "sources": [
       {
@@ -43644,7 +46971,7 @@
         "name": "JavaGuide 开源面试题库",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "status": "ok",
-        "fetched": 506
+        "fetched": 570
       },
       {
         "name": "fe-interview 前端面试题库",
