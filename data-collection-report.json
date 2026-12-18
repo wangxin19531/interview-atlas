@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T08:00:32.407Z",
+  "generatedAt": "2026-12-18T07:43:27.495Z",
   "curatedCount": 45,
   "collectedCount": 1449,
   "lastRun": {
     "candidates": 1415,
     "intraSourceDuplicates": 8,
-    "bankDuplicates": 1301,
-    "added": 106
+    "bankDuplicates": 1407,
+    "added": 0
   },
   "sources": [
     {
