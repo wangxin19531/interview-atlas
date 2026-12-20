@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T07:25:18.392Z",
+  "generatedAt": "2026-12-20T07:34:22.994Z",
   "questions": [
     {
       "id": "Q-001",
@@ -46948,17 +46948,2047 @@
         "crawledAt": "2026-12-17T08:00:32.407Z"
       },
       "updatedAt": "2026-12-17T08:00:32.407Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-393",
+      "title": "Python 是动态类型语言，为什么还要写类型注解？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 对象与数据类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-394",
+      "title": "可变对象和不可变对象有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 对象与数据类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-395",
+      "title": "赋值、浅拷贝和深拷贝有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 对象与数据类型。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-396",
+      "title": "list、tuple、dict 和 set 怎么选？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 常用数据结构。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-397",
+      "title": "Python 的字典底层是怎么实现的？为什么查找速度快？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 常用数据结构。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-398",
+      "title": "`*args` 和 `**kwargs` 有什么用？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 函数、装饰器与生成器。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-399",
+      "title": "Python 装饰器是什么？它是怎么实现的？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 函数、装饰器与生成器。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-400",
+      "title": "可迭代对象、迭代器和生成器有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 函数、装饰器与生成器。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-401",
+      "title": "类属性和实例属性有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 面向对象。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-402",
+      "title": "实例方法、类方法和静态方法有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 面向对象。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-403",
+      "title": "Python 是怎么处理异常的？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 异常处理与资源管理。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV6-404",
+      "title": "`with` 语句有什么用？什么是上下文管理器？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 基础常见面试题总结 · 异常处理与资源管理。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-basic-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-405",
+      "title": "进程、线程和协程有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 线程、进程与协程。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-406",
+      "title": "Python 有 GIL，为什么多线程还有用？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 线程、进程与协程。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-407",
+      "title": "多线程、多进程和协程怎么选？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 线程、进程与协程。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-408",
+      "title": "asyncio 是什么？它和协程有什么关系？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "JavaScript",
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · asyncio 与事件循环。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-409",
+      "title": "asyncio 的事件循环是怎么工作的？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · asyncio 与事件循环。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-410",
+      "title": "执行到 await 时，当前协程一定会让出执行权吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · asyncio 与事件循环。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-411",
+      "title": "为什么写了 async def，接口还是会阻塞？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · asyncio 与事件循环。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-412",
+      "title": "协程、Task 和 Future 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 异步任务的调度与协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-413",
+      "title": "连续写三个 await，三个请求会并发执行吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 异步任务的调度与协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-414",
+      "title": "多个任务的完成顺序和返回结果的顺序一样吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 异步任务的调度与协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-415",
+      "title": "gather 中一个任务失败了，其他任务会停止吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 异步任务的调度与协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-416",
+      "title": "有了 gather，为什么还需要 TaskGroup？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 异步任务的调度与协作。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-417",
+      "title": "asyncio 通常在一个线程里执行，为什么还需要加锁？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "数据库",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 并发安全与并发控制。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-418",
+      "title": "一次要发送 1000 个请求，如何限制最多同时执行 10 个？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 并发安全与并发控制。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-419",
+      "title": "限制最多 10 个并发，就能保证每秒最多请求 10 次吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 并发安全与并发控制。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV7-420",
+      "title": "已经用 Semaphore 限制了并发，为什么内存还会不断增长？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 并发安全与并发控制。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-421",
+      "title": "asyncio 怎么设置超时？超时后任务一定会立即结束吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 超时、取消与任务泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-422",
+      "title": "接口总共只允许耗时 3 秒，调用多个下游时怎么设置超时？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 超时、取消与任务泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-423",
+      "title": "调用 Task.cancel() 就能停止一个协程吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 超时、取消与任务泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-424",
+      "title": "父任务被取消了，它创建的其他任务也会被取消吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 超时、取消与任务泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-425",
+      "title": "请求已经超时或者用户已经取消了，为什么后台任务还在运行？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Java",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Java"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 并发编程常见面试题总结 · 超时、取消与任务泄漏。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Java 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-concurrency-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-426",
+      "title": "执行 `python app.py` 时，发生了什么？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · Python 代码的执行过程。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-427",
+      "title": "import 一个模块时，Python 做了哪些事情？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · Python 代码的执行过程。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-428",
+      "title": "Python 中的类也是对象吗？什么是元类？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · Python 代码的执行过程。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-429",
+      "title": "Python 对象在内存中是怎么存储的？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 对象与垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-430",
+      "title": "Python 的引用计数是怎么工作的？执行 del 就会释放内存吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 对象与垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-431",
+      "title": "什么是循环引用？为什么有了引用计数还需要垃圾回收？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 对象与垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-432",
+      "title": "Python 为什么要分代回收？什么时候会触发 GC？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 对象与垃圾回收。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV8-433",
+      "title": "Python 有垃圾回收机制，为什么还会出现内存泄漏？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "JavaScript",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "JavaScript",
+        "Java",
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 内存泄漏与对象的生命周期。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "JavaScript 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "前端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-434",
+      "title": "函数已经执行完了，为什么局部变量还没有被回收？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 内存泄漏与对象的生命周期。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-435",
+      "title": "为什么只保存了几条异常信息，也可能占用大量内存？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 内存泄漏与对象的生命周期。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-436",
+      "title": "Python 对象已经被回收了，为什么进程占用的内存没有下降？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 内存管理与性能排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-437",
+      "title": "一个 Python 服务的内存一直增长，怎么排查？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 内存管理与性能排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-438",
+      "title": "Python 程序为什么运行得慢？如何定位和优化？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 运行时常见面试题总结 · 内存管理与性能排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-runtime-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-439",
+      "title": "Django、Flask 和 FastAPI 有什么区别？怎么选？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · FastAPI 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-440",
+      "title": "一个 HTTP 请求到达 FastAPI 之后，经历了哪些过程？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "计算机网络",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "计算机网络"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · FastAPI 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "计算机网络 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-441",
+      "title": "FastAPI 是怎么匹配路由的？为什么路由的定义顺序会影响结果？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · FastAPI 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-442",
+      "title": "FastAPI 的中间件和依赖注入有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · FastAPI 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-443",
+      "title": "FastAPI 已经校验了请求参数，为什么还要定义响应模型？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · FastAPI 框架。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-444",
+      "title": "FastAPI 如何接入数据库？Engine、Connection 和 Session 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 数据库操作与连接池。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-445",
+      "title": "FastAPI 如何管理数据库 Session 的生命周期？为什么经常要用 yield？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 数据库操作与连接池。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KV9-446",
+      "title": "SQLAlchemy 中的 flush、commit 和 rollback 有什么区别？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "基础",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 数据库操作与连接池。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-447",
+      "title": "同一个 AsyncSession 可以给多个协程同时使用吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 数据库操作与连接池。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-448",
+      "title": "数据库连接池有什么用？连接池大小应该怎么设置？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 数据库操作与连接池。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-449",
+      "title": "FastAPI 服务是怎么部署的？Uvicorn、Gunicorn 和 Nginx 分别有什么用？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 服务部署与生命周期管理。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-450",
+      "title": "FastAPI 启动多个 worker 之后，全局变量和数据库连接池会怎样？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 服务部署与生命周期管理。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-451",
+      "title": "服务进程还活着，就说明服务可以正常处理请求吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "操作系统",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "操作系统"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 服务部署与生命周期管理。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "操作系统 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-452",
+      "title": "FastAPI 服务如何实现优雅停机？还没执行完的请求怎么办？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "算法编程",
+      "difficulty": "困难",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 服务部署与生命周期管理。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-453",
+      "title": "如何对一个 FastAPI 接口进行压测？怎么看压测结果？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 性能优化与线上问题排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-454",
+      "title": "只查询了 20 条订单，为什么 ORM 执行了 21 条 SQL？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 性能优化与线上问题排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-455",
+      "title": "数据库查询已经走了索引，为什么接口还是很慢？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 性能优化与线上问题排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-456",
+      "title": "数据库负载并不高，为什么 FastAPI 服务的连接池却耗尽了？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 性能优化与线上问题排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MXVJ6KVA-457",
+      "title": "FastAPI 服务上线之后，偶尔出现 502、503、504，怎么排查？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Python 后端开发常见面试题总结 · 性能优化与线上问题排查。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "后端开发",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/python/python-backend-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-20T07:34:22.994Z"
+      },
+      "updatedAt": "2026-12-20T07:34:22.994Z"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-19T07:25:18.392Z",
+    "generatedAt": "2026-12-20T07:34:22.994Z",
     "curatedCount": 45,
-    "collectedCount": 1449,
+    "collectedCount": 1514,
     "lastRun": {
-      "candidates": 1415,
+      "candidates": 1428,
       "intraSourceDuplicates": 8,
-      "bankDuplicates": 1407,
-      "added": 0
+      "bankDuplicates": 1355,
+      "added": 65
     },
     "sources": [
       {
@@ -46971,7 +49001,7 @@
         "name": "JavaGuide 开源面试题库",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "status": "ok",
-        "fetched": 570
+        "fetched": 583
       },
       {
         "name": "fe-interview 前端面试题库",
