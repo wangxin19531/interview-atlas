@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T08:09:17.608Z",
+  "generatedAt": "2026-12-28T09:19:18.063Z",
   "questions": [
     {
       "id": "Q-001",
@@ -48978,17 +48978,328 @@
         "crawledAt": "2026-12-20T07:34:22.994Z"
       },
       "updatedAt": "2026-12-20T07:34:22.994Z"
+    },
+    {
+      "id": "COL-MY72GBQJ-120",
+      "title": "第 5 个任务能比第 3 个先执行吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQJ-121",
+      "title": "同一个对象放进 HashMap，为什么取不出来？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQJ-122",
+      "title": "联合索引能省掉排序吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库",
+        "算法与数据结构"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测 · 再试试这 5 道面试题。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQJ-123",
+      "title": "同一个事务查两次余额，结果一样吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "数据库",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "数据库"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测 · 再试试这 5 道面试题。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "数据库 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQJ-124",
+      "title": "热门商品缓存过期，加个随机时间管用吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Redis",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Redis"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测 · 再试试这 5 道面试题。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Redis 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQJ-125",
+      "title": "方法加了 `@Transactional`，抛异常就会回滚吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测 · 再试试这 5 道面试题。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQK-126",
+      "title": "同一条支付消息收到两次，怎么避免重复加积分？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测 · 再试试这 5 道面试题。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBQK-127",
+      "title": "答对了，换个条件还能答出来吗？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "综合技术",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "高频考点"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · 常见面试题自测 · 再试试这 5 道面试题。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "综合技术 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "计算机基础",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/interview-preparation/self-test-of-common-interview-questions.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBRN-703",
+      "title": "Redis Sentinel 和 Redis Cluster 怎么选？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Redis",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Redis"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Redis 常见知识点&面试题总结(下) · Redis 集群。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Redis 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/redis/redis-questions-02.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
+    },
+    {
+      "id": "COL-MY72GBRN-704",
+      "title": "Redis Cluster 扩容时，客户端怎么找到搬走的 key？",
+      "company": "未标注",
+      "role": "通用开发岗",
+      "direction": "Redis",
+      "year": 2026,
+      "season": "持续更新",
+      "type": "技术问答",
+      "difficulty": "进阶",
+      "tags": [
+        "Redis"
+      ],
+      "heat": 50,
+      "detail": "本题来自公开题库「JavaGuide 开源面试题库」 · Redis 常见知识点&面试题总结(下) · Redis 集群。原题与完整解析请通过下方来源链接查看。",
+      "answer": [],
+      "points": [
+        "Redis 方向高频考点",
+        "建议结合来源原文整理答案要点"
+      ],
+      "category": "数据库与中间件",
+      "origin": "collected",
+      "source": {
+        "name": "JavaGuide 开源面试题库",
+        "url": "https://github.com/Snailclimb/JavaGuide/blob/main/docs/database/redis/redis-questions-02.md",
+        "type": "github-open",
+        "license": "Apache-2.0（开源项目，题目原文版权归原作者所有）",
+        "crawledAt": "2026-12-28T09:19:18.063Z"
+      },
+      "updatedAt": "2026-12-28T09:19:18.063Z"
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-27T08:09:17.608Z",
+    "generatedAt": "2026-12-28T09:19:18.063Z",
     "curatedCount": 45,
-    "collectedCount": 1514,
+    "collectedCount": 1524,
     "lastRun": {
-      "candidates": 1428,
+      "candidates": 1430,
       "intraSourceDuplicates": 8,
-      "bankDuplicates": 1420,
-      "added": 0
+      "bankDuplicates": 1412,
+      "added": 10
     },
     "sources": [
       {
@@ -49001,7 +49312,7 @@
         "name": "JavaGuide 开源面试题库",
         "url": "https://github.com/Snailclimb/JavaGuide",
         "status": "ok",
-        "fetched": 583
+        "fetched": 585
       },
       {
         "name": "fe-interview 前端面试题库",

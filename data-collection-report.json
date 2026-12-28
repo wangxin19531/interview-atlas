@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T08:09:17.608Z",
+  "generatedAt": "2026-12-28T09:19:18.063Z",
   "curatedCount": 45,
-  "collectedCount": 1514,
+  "collectedCount": 1524,
   "lastRun": {
-    "candidates": 1428,
+    "candidates": 1430,
     "intraSourceDuplicates": 8,
-    "bankDuplicates": 1420,
-    "added": 0
+    "bankDuplicates": 1412,
+    "added": 10
   },
   "sources": [
     {
@@ -19,7 +19,7 @@
       "name": "JavaGuide 开源面试题库",
       "url": "https://github.com/Snailclimb/JavaGuide",
       "status": "ok",
-      "fetched": 583
+      "fetched": 585
     },
     {
       "name": "fe-interview 前端面试题库",
